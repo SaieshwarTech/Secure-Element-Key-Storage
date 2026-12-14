@@ -1,0 +1,13 @@
+Secure Element Key Storage
+==========================
+
+   +-----------------+     +-------------------+     +------------------+
+   | RC522 + ATECC60 | --> |      ESP32        | --> | Local verify     |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
