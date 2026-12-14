@@ -2,11 +2,11 @@
 
 [![Platform](https://img.shields.io/badge/platform-ESP32-blue.svg)](https://www.espressif.com/en/products/socs/esp32)
 [![Language](https://img.shields.io/badge/language-C%2B%2B%20(Arduino)-orange.svg)](https://www.arduino.cc/)
-[![Level](https://img.shields.io/badge/level-Advanced-green.svg)](#)
+[![Level](https://img.shields.io/badge/level-Beginner-green.svg)](#)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> Store authorized card hashes/keys in ATECC608A; keys never leave the chip.
+> ESP32 IoT security project (Arduino/C++): Store authorized card hashes/keys in ATECC608A; keys never leave the chip
 
 An **ESP32 IoT security** project focused on hardware key storage, resists firmware dumping.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
@@ -26,8 +26,8 @@ Hardware key storage, resists firmware dumping.
 
 ```mermaid
 flowchart LR
-    A[Input: RC522 + ATECC608A I2C] --> B[Controller: ESP32]
-    B --> C[Output: Local verify]
+    A[Input: RC522 + ATECC60] --> B[Controller: ESP32]
+    B --> C[Output: Signed / encrypted telemetry]
     B --> D[Wi-Fi, TLS, MQTT]
     D --> E[Backend: Node + Express]
     E --> F[(MongoDB)]
@@ -53,8 +53,13 @@ Secure-Element-Key-Storage/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Secure Element Key Storage · ESP32 · ESP32, ATECC608A, RC522 · Hardware key storage, resists firmware dumping. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `secure` `element` `key` `storage`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `rc522` `authentication` `secure` `element` `key` `storage`
 
 ---
 
